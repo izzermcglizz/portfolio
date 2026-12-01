@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Izzy — UGC creator for tech &amp; AI brands</title>
-<meta name="description" content="Izzy — UGC creator making short-form video for tech, AI and lifestyle brands. 9M+ campaign views across Replit, Manus, Tapnow and Tonebird." />
+<meta name="description" content="Izzy — UGC creator making short-form video for tech, AI and lifestyle brands." />
 <meta name="theme-color" content="#f6f6f4" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -221,7 +221,7 @@
 
 <nav><div class="wrap">
   <a href="#" class="name">Izzy®</a>
-  <div class="links"><a href="#top">Top reels</a><a href="#campaigns">Campaigns</a><a href="#work">Work</a><a href="#contact">Contact</a></div>
+  <div class="links"><a href="#top">Top reels</a><a href="#work">Work</a><a href="#contact">Contact</a></div>
   <div class="right"><span class="clock" id="clock">--:--:--</span><span class="status"><i></i>Open to collabs</span></div>
 </div></nav>
 
@@ -231,7 +231,7 @@
     <div class="hero-meta">
       <div class="rv" style="--d:.05s"><span class="label">Discipline</span>UGC &amp; short-form video</div>
       <div class="rv" style="--d:.15s"><span class="label">Focus</span>Tech, AI &amp; lifestyle brands</div>
-      <div class="rv" style="--d:.25s"><span class="label">Formats</span>Campaign accounts, endorsements, cinematic</div>
+      <div class="rv" style="--d:.25s"><span class="label">Formats</span>UGC, endorsements, cinematic</div>
       <div class="rv" style="--d:.35s"><span class="label">Platforms</span>Instagram, TikTok</div>
     </div>
 
@@ -248,10 +248,10 @@
     </div>
 
     <div class="num-strip">
-      <div class="rv"><b data-count="9" data-suf="M+">0</b><span class="label">Campaign views</span></div>
-      <div class="rv" style="--d:.1s"><b data-count="624" data-suf="K">0</b><span class="label">Top single reel</span></div>
+      <div class="rv"><b data-count="239" data-suf="K">0</b><span class="label">Top single reel</span></div>
+      <div class="rv" style="--d:.1s"><b data-count="17" data-suf="K">0</b><span class="label">Instagram followers</span></div>
       <div class="rv" style="--d:.2s"><b data-count="80" data-suf="K">0</b><span class="label">TikTok followers</span></div>
-      <div class="rv" style="--d:.3s"><b data-count="12" data-suf="+">0</b><span class="label">Brands</span></div>
+      <div class="rv" style="--d:.3s"><b data-count="11" data-suf="+">0</b><span class="label">Brands</span></div>
     </div>
   </header>
 </div>
@@ -264,7 +264,7 @@
       <span class="rule line-draw"></span>
       <span class="label rv">(01) — Top performing</span>
       <h2 class="split">Best performing</h2>
-      <p class="rv" style="--d:.2s">The three highest-view reels across my campaign accounts. Click any reel to watch it on Instagram.</p>
+      <p class="rv" style="--d:.2s">My three highest-view reels. Click any reel to watch it on Instagram.</p>
     </div>
     <div class="top3" id="top3"></div>
 
@@ -280,7 +280,7 @@
     </div>
   </section>
 
-  <section id="campaigns">
+  <section id="campaigns" hidden>
     <div class="sec-head">
       <span class="rule line-draw"></span>
       <span class="label rv">(02) — Campaigns</span>
@@ -293,7 +293,7 @@
   <section id="work">
     <div class="sec-head">
       <span class="rule line-draw"></span>
-      <span class="label rv">(03) — UGC &amp; endorsements</span>
+      <span class="label rv">(02) — UGC &amp; endorsements</span>
       <h2 class="split">Selected work</h2>
       <p class="rv" style="--d:.2s">Posted on my own Instagram &amp; TikTok.</p>
     </div>
@@ -308,7 +308,7 @@
   <section>
     <div class="sec-head">
       <span class="rule line-draw"></span>
-      <span class="label rv">(04) — Clients</span>
+      <span class="label rv">(03) — Clients</span>
       <h2 class="split">Clients</h2>
       <p></p>
     </div>
@@ -316,7 +316,7 @@
   </section>
 
   <div class="contact" id="contact">
-    <span class="label rv">(05) — Let's work together</span>
+    <span class="label rv">(04) — Let's work together</span>
     <a class="big rv" href="mailto:izzyxmcglizzy@gmail.com" id="mail">izzyxmcglizzy@gmail.com ↗</a>
     <div class="foot"><span>© 2026 Izzy</span><div><a href="https://www.tiktok.com/@izzermcglizzer" target="_blank" rel="noopener">TikTok</a><a href="https://www.instagram.com/izzermcglizzer" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/izzermcglizzer" target="_blank" rel="noopener">Telegram</a></div></div>
   </div>
@@ -326,18 +326,8 @@
 <script>
 // Top-performing reels, from top_reels.md (IG grid view counts, 2026-11-20), sorted by views.
 const TOP_REELS = [
-  ['izzercreates', 'Replit', 'DdRTRGHEeDO', '624K', 624],
-  ['izzercreates', 'Replit', 'DYo6JjipEu8', '596K', 596],
-  ['izzercreates', 'Replit', 'DaiFcR2p5mF', '530K', 530],
-  ['izzercreates', 'Replit', 'DY07UJDp2qg', '257K', 257],
   ['buildingwizzy', 'Manus', 'DbiqI31Dt6W', '239K', 239],
-  ['izzercreates', 'Replit', 'DaflOWqJpdn', '237K', 237],
   ['buildingwizzy', 'Manus', 'DctJPsCFanj', '227K', 227],
-  ['izzercreates', 'Replit', 'DZZ2SEUJJUd', '220K', 220],
-  ['izzercreates', 'Replit', 'DasPIVBpki1', '183K', 183],
-  ['izzercreates', 'Replit', 'De33jotAams', '180K', 180],
-  ['izzercreates', 'Replit', 'DaqGXXjJWJ1', '155K', 155],
-  ['izzercreates', 'Replit', 'DfMQL9_DyD1', '153K', 153],
   ['buildingwizzy', 'Manus', 'DcgDyNzE9Om', '138K', 138],
   ['buildingwizzy', 'Manus', 'DclbB7MFex8', '100K', 100],
 ].map(([acct, brand, id, views, n]) => ({ acct, brand, id, views, n, url: `https://www.instagram.com/${acct}/reel/${id}/` }));
@@ -425,6 +415,7 @@ const TOP_REELS = [
     </div>`).join('');
   $$('#track .hud').forEach(el => { const r = rest[el.dataset.i]; gifTile(el, r, { label: '#' + String(+el.dataset.i + 4).padStart(2, '0'), right: r.views }); });
   const slides = $$('#track .slide');
+  if (slides.length < 2) $('#hs').hidden = true;   // not enough extra reels for a strip
 
   // view counts tick up when a reel slides into view, and again on hover
   function tickUp(el, D) {
@@ -455,6 +446,7 @@ const TOP_REELS = [
     requestAnimationFrame(hsTick);
   }
   function goTo(i) {
+    if (slides.length < 2) return;
     i = Math.max(0, Math.min(slides.length - 1, i));
     const top = scrollY + hs.getBoundingClientRect().top - NAV + (i / (slides.length - 1)) * range();
     scrollTo({ top, behavior: 'smooth' });
@@ -499,9 +491,8 @@ const TOP_REELS = [
   addEventListener('resize', () => { if (innerWidth !== lastW) { lastW = innerWidth; measure(); } });   // ignore phone URL-bar height changes
   hsTick();
 
-  /* campaigns (Tapnow added) */
+  /* campaigns (section hidden for now; remove `hidden` on #campaigns to bring it back) */
   const CMPS = [
-    ['Replit', '@izzercreates · AI app builder', '"Tech for whimsical girlies": a relatable take on building apps.', 'replit', '8M+'],
     ['Manus', '@buildingwizzy · AI agent', '"Girl in tech" persona showing what the agent can build.', 'manus', '1M+'],
     ['Tapnow', '@codewissa · AI creative OS', 'Newest campaign account, already around 100K views.', 'tapnow', '100K+', true],
     ['Tonebird', '@candace.texts · AI reply assistant', 'Text-story account built around relatable texting moments.', 'tonebird', '50K+', false, true],
@@ -515,11 +506,11 @@ const TOP_REELS = [
     </div>`).join('');
 
   /* clients */
-  $('#brands').innerHTML = ['Replit', 'Manus', 'Tapnow', 'Kaze AI', 'Tonebird', 'Widgify', 'Brillic Media', 'Amor Fati', 'Alassari', 'Barrenbliss', 'BUD', 'Rosé All Day']
+  $('#brands').innerHTML = ['Manus', 'Tapnow', 'Kaze AI', 'Tonebird', 'Widgify', 'Brillic Media', 'Amor Fati', 'Alassari', 'Barrenbliss', 'BUD', 'Rosé All Day']
     .map((b, i) => `<span class="rv" style="--d:${i * .05}s">${b}</span>`).join('');
 
   /* ticker */
-  const tick = ['9M+ campaign views', '624K top reel', '26 reels over 100K', '80K TikTok', '17K Instagram', 'Replit · Manus · Tapnow · Tonebird', 'Open to collabs'];
+  const tick = ['239K top reel', '80K TikTok', '17K Instagram', '11+ brands', 'Tech · AI · Lifestyle', 'Open to collabs'];
   $('#ticker').innerHTML = [...tick, ...tick, ...tick].map(t => `<span>${t}</span>`).join('');
 
   /* split headings into chars */
