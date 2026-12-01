@@ -248,8 +248,8 @@
     </div>
 
     <div class="num-strip">
-      <div class="rv"><b data-count="239" data-suf="K">0</b><span class="label">Top single reel</span></div>
-      <div class="rv" style="--d:.1s"><b data-count="17" data-suf="K">0</b><span class="label">Instagram followers</span></div>
+      <div class="rv"><b data-count="9" data-suf="M+">0</b><span class="label">Campaign views</span></div>
+      <div class="rv" style="--d:.1s"><b data-count="624" data-suf="K">0</b><span class="label">Top single reel</span></div>
       <div class="rv" style="--d:.2s"><b data-count="80" data-suf="K">0</b><span class="label">TikTok followers</span></div>
       <div class="rv" style="--d:.3s"><b data-count="11" data-suf="+">0</b><span class="label">Brands</span></div>
     </div>
@@ -326,8 +326,18 @@
 <script>
 // Top-performing reels, from top_reels.md (IG grid view counts, 2026-11-20), sorted by views.
 const TOP_REELS = [
+  ['izzercreates', '', 'DdRTRGHEeDO', '624K', 624],
+  ['izzercreates', '', 'DYo6JjipEu8', '596K', 596],
+  ['izzercreates', '', 'DaiFcR2p5mF', '530K', 530],
+  ['izzercreates', '', 'DY07UJDp2qg', '257K', 257],
   ['buildingwizzy', 'Manus', 'DbiqI31Dt6W', '239K', 239],
+  ['izzercreates', '', 'DaflOWqJpdn', '237K', 237],
   ['buildingwizzy', 'Manus', 'DctJPsCFanj', '227K', 227],
+  ['izzercreates', '', 'DZZ2SEUJJUd', '220K', 220],
+  ['izzercreates', '', 'DasPIVBpki1', '183K', 183],
+  ['izzercreates', '', 'De33jotAams', '180K', 180],
+  ['izzercreates', '', 'DaqGXXjJWJ1', '155K', 155],
+  ['izzercreates', '', 'DfMQL9_DyD1', '153K', 153],
   ['buildingwizzy', 'Manus', 'DcgDyNzE9Om', '138K', 138],
   ['buildingwizzy', 'Manus', 'DclbB7MFex8', '100K', 100],
 ].map(([acct, brand, id, views, n]) => ({ acct, brand, id, views, n, url: `https://www.instagram.com/${acct}/reel/${id}/` }));
@@ -390,7 +400,7 @@ const TOP_REELS = [
       `<span class="go-ig">Watch on Instagram ↗</span>`);
     const a = document.createElement('a');
     Object.assign(a, { className: 'gif', href: r.url, target: '_blank', rel: 'noopener' });
-    a.setAttribute('aria-label', `Watch ${r.brand} reel (${r.views} views) on Instagram`);
+    a.setAttribute('aria-label', `Watch ${r.brand || '@' + r.acct} reel (${r.views} views) on Instagram`);
     const img = new Image(); img.alt = ''; img.loading = 'lazy'; img.decoding = 'async'; img.src = `videos/top/${r.id}.gif`;
     img.onerror = () => { a.replaceWith(); embed(el, r.id); el.classList.add('is-embed'); };
     a.appendChild(img); el.prepend(a);
@@ -400,9 +410,9 @@ const TOP_REELS = [
   $('#top3').innerHTML = TOP_REELS.slice(0, 3).map((r, i) => `
     <div class="card rv" style="--d:${i * .15}s">
       <div class="hud wipe" style="--d:${i * .15}s" data-i="${i}"><span class="rank">0${i + 1}</span></div>
-      <div class="cap"><b data-count="${r.n}" data-suf="K">0</b><a class="label" href="${r.url}" target="_blank" rel="noopener">${r.brand}<br/>@${r.acct} ↗</a></div>
+      <div class="cap"><b data-count="${r.n}" data-suf="K">0</b><a class="label" href="${r.url}" target="_blank" rel="noopener">${r.brand ? r.brand + '<br/>' : ''}@${r.acct} ↗</a></div>
     </div>`).join('');
-  $$('#top3 .hud').forEach(el => { const r = TOP_REELS[el.dataset.i]; gifTile(el, r, { label: r.brand, right: r.views + ' views' }); });
+  $$('#top3 .hud').forEach(el => { const r = TOP_REELS[el.dataset.i]; gifTile(el, r, { label: r.brand || '@' + r.acct, right: r.views + ' views' }); });
 
   /* reel strip: pinned on screen, scrolling the page moves the reels sideways */
   const rest = TOP_REELS.slice(3);
@@ -510,7 +520,7 @@ const TOP_REELS = [
     .map((b, i) => `<span class="rv" style="--d:${i * .05}s">${b}</span>`).join('');
 
   /* ticker */
-  const tick = ['239K top reel', '80K TikTok', '17K Instagram', '11+ brands', 'Tech · AI · Lifestyle', 'Open to collabs'];
+  const tick = ['9M+ campaign views', '624K top reel', '26 reels over 100K', '80K TikTok', '17K Instagram', '11+ brands', 'Open to collabs'];
   $('#ticker').innerHTML = [...tick, ...tick, ...tick].map(t => `<span>${t}</span>`).join('');
 
   /* split headings into chars */
